@@ -1,0 +1,26 @@
+
+.eid{
+  font-family: "Edu NSW ACT Cursive", cursive;
+  font-size: x-large;
+  text-align: center;
+  font-weight:700;
+  color: chocolate;
+}
+a{
+    text-decoration: none;
+    color: rgb(92, 92, 92);
+}
+.z{
+   font-family: 'Times New Roman', Times, serif;
+   font-style: italic; 
+   font-weight: 400;
+   text-align: center;
+   margin-top: -20px;
+}
+form{
+    text-align: center;
+}
+ul{
+    text-align: justify;
+    
+}
